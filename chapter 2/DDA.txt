@@ -1,0 +1,23 @@
+DDA
+DDA stands for digital differnential analyzer
+an incremental scan-coonversion algrothim
+used to rasterize a straight line
+by calculating pixel positions using
+small increments in x and y coordinates
+
+ie it takes dx=x2-x1 and dx=y2-y1 and 
+from that it will determine how the x and y will go on along 
+the equation 
+
+steps:
+calculate dx dy
+we have steps=max(|dx|,|dy|)
+now xinc=dx/steps
+and yinc=dy/steps
+
+for point along line
+x=xinit+xinc and same for y
+
+we will have round figure points
+ and boom we have our line
+ 

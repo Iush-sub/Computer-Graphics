@@ -1,0 +1,20 @@
+//Rasterization is the process of converting geometric objects
+//such as line circles and polygons into pixels on a raster display.
+
+//since the computer screen is not continuous at every
+//point its hard for us to to draw lines
+
+//because the st line between any two pix maynot have 
+//straigh pixels running perfectly 
+
+//so we need algrothim to draw a line as perfectly as
+//possible
+
+//mathematically a line exixt via real numbers point
+//but for pixel co ordinates we need integer
+//ths exception is the core reason we have two main
+//algorithm to follow to create line 
+
+//in our course we will learn two methods
+//dda and bresenhams line drawing algrothim
+
